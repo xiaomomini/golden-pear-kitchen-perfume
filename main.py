@@ -2,14 +2,15 @@
 
 import os
 
-RECIPE = """Pear and bergamot lift a soft floral heart; musk, vanilla and cedar settle warmly. An original blend inspired by J'adore's public notes, not its formula; one 10 g batch for a 15 ml spray bottle.
-Use skin-safe cosmetic fragrance oils/accords; weigh on a 0.01 g scale.
-Base (g): musk 0.18, vanilla 0.11, cedar 0.08, blackberry 0.05.
-Heart (g): jasmine 0.18, lily-of-the-valley 0.14, tuberose 0.13, freesia 0.10, rose 0.14, orchid 0.09, plum 0.09, violet 0.07.
-Top (g): pear 0.14, melon 0.07, magnolia 0.10, peach 0.09, mandarin 0.12, bergamot 0.12.
-Oil 2.00 g + perfumer's alcohol 8.00 g = 10.00 g total (20%).
-In a clean bottle, add base and swirl, then stir in heart. Add top, pour in alcohol, cap and roll gently.
-Macerate sealed in a dark cupboard for 14 days, then rest 24 hours. Patch-test a drop inside the elbow; wait 24 hours and skip if red or itchy."""
+RECIPE = """Cut pear and crushed bergamot peel lift white flowers over musk and vanilla. An original J'adore-inspired perfume for one 10 g bottle.
+Use ready-to-use, skin-safe fragrance oils or accords; weigh on a 0.01 g scale.
+Base (g, total 0.45): musk 0.18, vanilla 0.14, cedar 0.08, blackberry 0.05.
+Heart (g, total 0.93): jasmine 0.24, lily-of-the-valley 0.14, tuberose 0.12, freesia 0.10, rose 0.14, orchid 0.07, plum 0.06, violet 0.06.
+Top (g, total 0.62): pear 0.15, melon 0.06, magnolia 0.10, peach 0.08, mandarin 0.12, bergamot 0.11.
+2.00 g oils + 8.00 g perfumer's alcohol = 10.00 g total (20%).
+Add the base to a clean bottle and swirl. Add the heart and swirl; add the top, then alcohol, cap, and roll gently.
+Macerate sealed in a cool, dark cupboard for 21 days, swirling daily for a week; then rest 24 hours.
+Patch-test a drop inside the elbow for 24 hours; stop if skin reddens or itches."""
 
 
 def main():
